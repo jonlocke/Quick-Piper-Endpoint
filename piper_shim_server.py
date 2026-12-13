@@ -27,6 +27,11 @@ VOICE_ALIASES = {
     "corie": os.environ.get("PIPER_CORI_VOICE", "en_GB-cori-medium").strip(),
     "semaine": os.environ.get("PIPER_SEMAINE_VOICE", "en_GB-semaine-medium").strip(),
     "southern_english_female": os.environ.get("PIPER_SOUTHERN_ENGLISH_FEMALE_VOICE", "en_GB-southern_english_female-medium").strip(),
+    "northern_english_male": os.environ.get("PIPER_NORTHERN_ENGLISH_MALE_VOICE", "en_GB-northern_english_male-medium").strip(),
+    "sam": os.environ.get("PIPER_SAM_VOICE", os.environ.get("PIPER_NORTHERN_ENGLISH_MALE_VOICE", "en_GB-northern_english_male-medium")).strip(),
+    "alba": os.environ.get("PIPER_ALBA_VOICE", "en_GB-alba-medium").strip(),
+    "jenny": os.environ.get("PIPER_JENNY_VOICE", "en_GB-jenny_dioco-medium").strip(),
+    "jenny_dioco": os.environ.get("PIPER_JENNY_VOICE", "en_GB-jenny_dioco-medium").strip(),
 }
 
 def _resolve_voice_name(name: str) -> str:
